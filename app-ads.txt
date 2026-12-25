@@ -508,3 +508,4 @@ rubiconproject.com, 26250, RESELLER
 Optimanetwork.com, 320005, RESELLER
 zetaglobal.net, 551, RESELLER
 limpid.tv, 929556, RESELLER
+chartboost.com, 6b2e416116845a6a44fc83b8, DIRECT
