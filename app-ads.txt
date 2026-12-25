@@ -830,3 +830,5 @@ dauup.com, 34249, RESELLER, 4daba13e2b0dfd92
 anyclip.com, 001Te00000mIqe3IAC, RESELLER
 triplelift.com, 424, RESELLER, 6c33edb13117fd86
 plusoneads.com, startio, RESELLER
+facebook.com, 4601123650160246, DIRECT, c3e742875b
+facebook.com, 1230501439405794, DIRECT, c3e742875b
